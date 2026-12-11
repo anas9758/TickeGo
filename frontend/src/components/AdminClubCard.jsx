@@ -25,7 +25,7 @@ const AdminClubCard = ({ club, onEdit, onDelete, onViewEvents, onViewStats }) =>
   return (
     <div className="group relative bg-surface/60 border border-white/10 rounded-2xl overflow-hidden backdrop-blur-xl hover:border-white/20 transition-all duration-300 hover:shadow-xl hover:shadow-primary/5">
       {/* Top gradient accent */}
-      <div className={`h-1.5 w-full bg-gradient-to-r ${gradient}`} />
+      <div className={`h-1.5 w-full bg-linear-to-r ${gradient}`} />
 
       <div className="p-5 space-y-4">
         {/* Club Header */}
@@ -40,7 +40,7 @@ const AdminClubCard = ({ club, onEdit, onDelete, onViewEvents, onViewStats }) =>
           <div className="flex-1 min-w-0">
             <h3 className="text-lg font-extrabold text-white truncate">{club.clubName || club.name}</h3>
             <p className="text-xs text-gray-400 truncate">Head: {club.name}</p>
-            <span className={`inline-block mt-1 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-gradient-to-r ${gradient} text-white`}>
+            <span className={`inline-block mt-1 text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-linear-to-r ${gradient} text-white`}>
               {club.clubType || 'Club'}
             </span>
           </div>
